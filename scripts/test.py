@@ -5,6 +5,8 @@ import numpy as np
 from scripts.utils.embedding import embed
 from scripts.utils.config import EMBED_DIR
 
+import utils.transport
+import utils.session
 # Load DB and model
 # EMBED_DIR = os.path.abspath(os.path.join(os.path.dirname(__file__), "../data/embeddings"))
 client = PersistentClient(path=EMBED_DIR)
